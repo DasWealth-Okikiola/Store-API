@@ -2,9 +2,6 @@
 
 A production-ready E-commerce Backend API built with Node.js and MongoDB. This project demonstrates advanced database querying capabilities, including dynamic filtering, multi-column sorting, and scalable pagination.
 
-## 🚀 Live Demo
-[Insert your Render/Deployment Link Here]
-
 ## 🛠 Tech Stack
 - **Runtime:** Node.js
 - **Framework:** Express.js
@@ -35,3 +32,4 @@ A production-ready E-commerce Backend API built with Node.js and MongoDB. This p
    ```bash
    git clone [https://github.com/DasWealth-Okikiola/Store-API.git](https://github.com/DasWealth-Okikiola/Store-API.git)
    cd Store-API
+
